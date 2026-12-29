@@ -1,8 +1,5 @@
 # 🌱 **AGRI.AI - Otonom Çiftlik ve Akıllı Tarım Asistanı**
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![AGRI.AI Banner](assets/banner.png)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white)
